@@ -1,0 +1,1 @@
+Hey, im Waltuh/Enrico, i was born in November 2012. I know some python and I love creating things, when I am more experienced I want to make my own games and make something that brings people like me together. At the moment I am trying to make my own LLM on my small budget, and I want to become a developer. Make games that are actually fun.
